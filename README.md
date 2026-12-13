@@ -25,7 +25,7 @@ PR URL / webhook / Action
 
 ## Quick start
 
-Install Node.js 22.19 or newer and pnpm 10.18.0. For Pi runs, install [Pi](https://pi.dev) and configure your chosen provider.
+Use Node.js 24 and pnpm 10.18.0 to match the Docker image. The local CLI and server support Node.js 22.19 or newer. For Pi runs, install [Pi](https://pi.dev) and configure your chosen provider.
 
 ```bash
 git clone https://github.com/L92-Labs/kiss-review.git

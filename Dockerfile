@@ -1,5 +1,5 @@
 # kiss-review CLI (+ optional server) for GitHub Actions / any host
-FROM node:22.19-bookworm-slim
+FROM node:24-bookworm-slim
 
 WORKDIR /app
 
