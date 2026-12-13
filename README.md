@@ -1,6 +1,10 @@
 # kiss-review
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Review pull requests on GitHub, GitLab, and GitLob. Run one model or merge findings from several models into a single review.
+
+![CLI options for running a pull request review](docs/images/kiss-review.svg)
 
 | Runtime | How |
 |---------|-----|
@@ -144,3 +148,7 @@ pnpm build && pnpm typecheck && pnpm test
 ## License
 
 [MIT](LICENSE)
+
+## Container releases
+
+Stable release tags such as `v1.2.3` trigger a build of `ghcr.io/l92-labs/kiss-review:1.2.3`. Check [published versions](https://github.com/L92-Labs/kiss-review/releases) before pulling an image.
