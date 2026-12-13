@@ -1,0 +1,9 @@
+.git
+.env*
+.dev.vars
+.runtime
+.serena
+**/node_modules
+**/dist
+**/.wrangler
+tasks

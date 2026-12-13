@@ -1,0 +1,25 @@
+# Copy to your app repo as .github/workflows/kiss-review.yml
+# Configure the model provider credentials and model below.
+name: kiss-review
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: read
+  pull-requests: write
+  checks: write
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    if: github.event.pull_request.draft == false
+    steps:
+      - name: Review PR
+        uses: L92-Labs/kiss-review@main
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REVIEW_BACKEND: openai-compat
+          OPENAI_COMPAT_BASE_URL: ${{ vars.OPENAI_COMPAT_BASE_URL }}
+          OPENAI_COMPAT_API_KEY: ${{ secrets.OPENAI_COMPAT_API_KEY }}
+          REVIEW_MODEL: ${{ vars.REVIEW_MODEL }}

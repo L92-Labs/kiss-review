@@ -1,0 +1,27 @@
+{
+  "name": "kiss-review",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI pull-request reviews for GitHub, GitLab and GitLob via CLI, GitHub Actions, Node.js or Cloudflare Workers",
+  "repository": "https://github.com/L92-Labs/kiss-review",
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@10.18.0",
+  "scripts": {
+    "build": "pnpm --filter @kiss-review/core build && pnpm --filter @kiss-review/cli build && pnpm --filter @kiss-review/server build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "vitest run",
+    "review": "pnpm --filter @kiss-review/cli review",
+    "dev:worker": "pnpm --filter @kiss-review/worker dev",
+    "deploy:worker": "pnpm --filter @kiss-review/worker deploy",
+    "dev:server": "pnpm --filter @kiss-review/server dev"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  }
+}

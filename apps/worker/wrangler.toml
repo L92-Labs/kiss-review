@@ -1,0 +1,32 @@
+name = "kiss-review"
+main = "src/index.ts"
+compatibility_date = "2026-10-17"
+compatibility_flags = ["nodejs_compat"]
+
+[ai]
+binding = "AI"
+
+[[queues.producers]]
+queue = "kiss-review"
+binding = "REVIEW_QUEUE"
+
+[[queues.consumers]]
+queue = "kiss-review"
+max_batch_size = 1
+max_retries = 3
+
+[[kv_namespaces]]
+binding = "IDEMPOTENCY"
+id = "00000000000000000000000000000000"
+preview_id = "00000000000000000000000000000000"
+
+[vars]
+REVIEW_BACKEND = "ai-gateway"
+# REVIEW_MODEL = "anthropic/claude-sonnet-4-5"
+# REVIEW_JURY = "anthropic/claude-sonnet-4-5,@cf/meta/llama-3.1-8b-instruct"
+# AI_GATEWAY_BASE_URL = "https://gateway.ai.cloudflare.com/v1/<account>/<gateway>/compat"
+# DRY_RUN = "1"
+
+# Secrets:
+#   GITHUB_TOKEN, GITHUB_WEBHOOK_SECRET, AI_GATEWAY_TOKEN, REVIEW_API_TOKEN
+#   (optional) GITLAB_TOKEN, GITLOB_TOKEN, OPENAI_COMPAT_*

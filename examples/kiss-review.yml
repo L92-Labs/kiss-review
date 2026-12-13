@@ -1,0 +1,18 @@
+# Drop this at the repo root as `.kiss-review.yml`
+min_severity: warning
+request_changes_on_error: true
+create_check_run: true
+related_files: true
+# dry_run: false
+
+# Optional path filters
+# paths:
+#   include: ["src/**", "apps/**"]
+#   exclude: ["**/*.md", "**/generated/**"]
+
+# Jury (Cloudflare / server / CLI --jury). Local Pi needs providers logged in.
+# jury:
+#   - provider: anthropic
+#     model: sonnet
+#   - provider: zai
+#     model: glm-5.3-flash

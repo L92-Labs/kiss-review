@@ -1,0 +1,12 @@
+{
+  "summary": "Fixture review for dry-run posting tests.",
+  "findings": [
+    {
+      "path": "src/example.ts",
+      "line": 12,
+      "severity": "warning",
+      "title": "Unhandled empty list",
+      "body": "Consider returning early when items is empty to avoid a confusing error."
+    }
+  ]
+}

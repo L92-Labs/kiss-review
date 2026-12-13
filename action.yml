@@ -1,0 +1,32 @@
+name: kiss-review
+description: Review pull requests with an OpenAI-compatible model or saved findings
+author: L92-Labs
+branding:
+  icon: check-circle
+  color: blue
+
+inputs:
+  url:
+    description: Pull request URL (auto from pull_request event if omitted)
+    required: false
+  dry_run:
+    description: If true, do not post comments
+    required: false
+    default: "false"
+  model:
+    description: Model id for single-model runs
+    required: false
+  provider:
+    description: Provider name when using Pi
+    required: false
+  jury:
+    description: Comma-separated provider/model list for jury merge
+    required: false
+  findings_in:
+    description: Skip models; post this JSON file
+    required: false
+
+runs:
+  using: docker
+  image: Dockerfile
+  entrypoint: /entrypoint-action.sh
